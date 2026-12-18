@@ -26,27 +26,28 @@ Right now I'm exploring **full-stack web development** and **AI tools** — turn
 
 ---
 
-## 🚀 Featured project
+## 🚀 My repositories
 
 <div align="center">
 
 <a href="https://github.com/vishnuvarthan-07/canteenflow">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishnuvarthan-07&repo=canteenflow&theme=tokyonight&hide_border=true" alt="CanteenFlow repository card" />
 </a>
+<a href="https://github.com/vishnuvarthan-07/vishnuvarthan-07">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishnuvarthan-07&repo=vishnuvarthan-07&theme=tokyonight&hide_border=true" alt="Profile repository card" />
+</a>
 
 </div>
 
-### 🍽️ [CanteenFlow](https://github.com/vishnuvarthan-07/canteenflow)
+| Repository | What it is | Visibility |
+|---|---|---|
+| 🍽️ [canteenflow](https://github.com/vishnuvarthan-07/canteenflow) | Canteen management — TypeScript, Express API, PostgreSQL, Drizzle ORM | 🌐 Public |
+| 🌈 [vishnuvarthan-07](https://github.com/vishnuvarthan-07/vishnuvarthan-07) | This colourful animated profile README | 🌐 Public |
+| 💗 shecare-womens-health-platform | Smart Women's Health & Private Care Platform — TypeScript | 🔒 Private |
+| 🏗️ vista-build-central | TypeScript project | 🔒 Private |
+| 📚 intellect-archive | TypeScript project | 🔒 Private |
 
-A canteen-focused full-stack project built as a TypeScript workspace with an Express API, PostgreSQL database and Drizzle ORM.
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
-</p>
+> 🔒 Private repositories are listed here so you can see everything I'm building — their code stays private.
 
 ---
 
